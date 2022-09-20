@@ -62,3 +62,4 @@ buck-out/
 /ios/Pods/
 /vendor/bundle/
 yarn.lock
+config.bat
